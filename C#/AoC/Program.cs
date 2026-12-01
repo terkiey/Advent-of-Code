@@ -10,7 +10,7 @@ internal class Program
         int year;
         if (args.Length == 0)
         {
-            year = 2025;
+            year = 2026;
         }
         else
         {

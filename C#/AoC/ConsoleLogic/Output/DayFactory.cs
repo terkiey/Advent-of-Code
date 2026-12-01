@@ -6,6 +6,22 @@ internal class DayFactory : IDayFactory
 {
     public Dictionary<int, Dictionary<int, Func<IDay>>> _factories = new();
 
+    public Dictionary<int, Func<IDay>> dayFactories2026 = new()
+    {
+        { 01, () => new Y2026Day01() },
+        //{ 02, () => new Y2025Day02() },
+        //{ 03, () => new Y2025Day03() },
+        //{ 04, () => new Y2025Day04() },
+        //{ 05, () => new Y2025Day05() },
+        //{ 06, () => new Y2025Day06() },
+        //{ 07, () => new Y2025Day07() },
+        //{ 08, () => new Y2025Day08() },
+        //{ 09, () => new Y2025Day09() },
+        //{ 10, () => new Y2025Day10() },
+        //{ 11, () => new Y2025Day11() },
+        //{ 12, () => new Y2025Day12() }
+    };
+
     public Dictionary<int, Func<IDay>> dayFactories2025 = new()
     {
         { 01, () => new Y2025Day01() },
@@ -156,6 +172,7 @@ internal class DayFactory : IDayFactory
         _factories.Add(2017, dayFactories2017);
         _factories.Add(2018, dayFactories2018);
         _factories.Add(2025, dayFactories2025);
+        _factories.Add(2026, dayFactories2026);
 
     }
 }
