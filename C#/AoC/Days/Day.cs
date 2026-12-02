@@ -22,7 +22,6 @@ internal abstract class Day : IDay
         string path = Path.Combine(AppContext.BaseDirectory, "Data", year.ToString(), filename);
         string[] input = File.ReadAllLines(path);
         FileTimer.Stop();
-
         return input;
     }
 
