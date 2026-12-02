@@ -86,13 +86,13 @@ internal class RunCommandProcessor : IRunCommandProcessor
         col1 = "Filetimes";
         col2 = $"Max: {fileTimes.Max()}ms";
         col3 = $"Min: {fileTimes.Min()}ms";
-        col4 = $"Average: {Math.Ceiling(fileTimes.Average())}ms";
+        col4 = $"Average: {Math.Round(fileTimes.Average(), 4)}ms";
         Console.WriteLine(col1.PadRight(10) + colSep + col2.PadRight(15) + colSep + col3.PadRight(15) + colSep + col4.PadRight(20));
 
         col1 = "Logictimes";
         col2 = $"Max: {logicTimes.Max()}ms";
         col3 = $"Min: {logicTimes.Min()}ms";
-        col4 = $"Average: {Math.Ceiling(logicTimes.Average())}ms";
+        col4 = $"Average: {Math.Round(logicTimes.Average(),4)}ms";
         Console.WriteLine(col1.PadRight(10) + colSep + col2.PadRight(15) + colSep + col3.PadRight(15) + colSep + col4.PadRight(20));
     }
 
