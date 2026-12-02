@@ -1,8 +1,4 @@
-﻿using Google.OrTools.ConstraintSolver;
-using System.ComponentModel.DataAnnotations;
-using System.Text;
-
-namespace AoC.Days;
+﻿namespace AoC.Days;
 
 internal class RainbowProgramRunner : IRainbowProgramRunner
 {
