@@ -62,14 +62,14 @@ internal class RunCommandProcessor : IRunCommandProcessor
     
         DayArgs dayArgs = new(filename, _year);
 
-        List<long> fileTimes = [];
-        List<long> logicTimes = [];
+        List<double> fileTimes = [];
+        List<double> logicTimes = [];
         for (int testIndex = 0; testIndex < testRuns; testIndex++)
         {
             IDay dayProgram = dayFactory();
             dayProgram.Main(dayArgs);
-            fileTimes.Add(dayProgram.FileTimer.ElapsedMilliseconds);
-            logicTimes.Add(dayProgram.LogicTimer.ElapsedMilliseconds);
+            fileTimes.Add(dayProgram.FileTimer.Elapsed.TotalMilliseconds);
+            logicTimes.Add(dayProgram.LogicTimer.Elapsed.TotalMilliseconds);
         }
 
         string col1;
