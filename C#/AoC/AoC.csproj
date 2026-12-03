@@ -153,6 +153,8 @@
     <None Remove="Data\2026\day01testinput.txt" />
     <None Remove="Data\2026\day02input.txt" />
     <None Remove="Data\2026\day02testinput.txt" />
+    <None Remove="Data\2026\day03input.txt" />
+    <None Remove="Data\2026\day03testinput.txt" />
     <None Remove="Data\day10input.txt" />
     <None Remove="Data\day10testinput.txt" />
     <None Remove="Data\day11input.txt" />
@@ -694,6 +696,12 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Data\2026\day02testinput.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\2026\day03input.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\2026\day03testinput.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
