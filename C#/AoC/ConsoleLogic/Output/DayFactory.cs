@@ -14,7 +14,7 @@ internal class DayFactory : IDayFactory
         { 04, () => new Y2026Day04() },
         { 05, () => new Y2026Day05() },
         { 06, () => new Y2026Day06() },
-        //{ 07, () => new Y2026Day07() },
+        { 07, () => new Y2026Day07() },
         //{ 08, () => new Y2026Day08() },
         //{ 09, () => new Y2026Day09() },
         //{ 10, () => new Y2026Day10() },
